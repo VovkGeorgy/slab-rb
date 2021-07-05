@@ -3,13 +3,11 @@ import { CommonModule, } from '@angular/common';
 import { BrowserModule } from '@angular/platform-browser';
 import { Routes, RouterModule } from '@angular/router';
 
-import { ComponentsComponent } from './components/components.component';
-import { NucleoiconsComponent } from './components/nucleoicons/nucleoicons.component';
+import { HomeComponent } from './components/home.component';
 
 const routes: Routes = [
     { path: '', redirectTo: 'home', pathMatch: 'full' },
-    { path: 'home', component: ComponentsComponent },
-    { path: 'nucleoicons', component: NucleoiconsComponent }
+    { path: 'home', component: HomeComponent },
 ];
 
 @NgModule({

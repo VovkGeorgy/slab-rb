@@ -9,7 +9,7 @@ import { AppComponent } from './app.component';
 import { NavbarComponent } from './shared/navbar/navbar.component';
 import { FooterComponent } from './shared/footer/footer.component';
 
-import { ComponentsModule } from './components/components.module';
+import { HomeModule } from './components/home.module';
 
 
 @NgModule({
@@ -23,7 +23,7 @@ import { ComponentsModule } from './components/components.module';
     NgbModule,
     FormsModule,
     RouterModule,
-    ComponentsModule,
+    HomeModule,
     AppRoutingModule,
   ],
   providers: [],
