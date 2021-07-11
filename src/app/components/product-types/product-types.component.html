@@ -1,0 +1,12 @@
+<div class="product-types">
+    <h3 class="product-types_title">Наши продукты</h3>
+    <div class="product-types_list">
+        <div class="product-type-item" *ngFor="let product of products" [routerLink]="['/']" fragment="{{product.url}}">
+            <div class="product-type-item_title">{{product.title}}</div>
+            <div class="product-type-item_image-wrap">
+                <img class="product-type-item_image" src="{{product.image}}">
+            </div>
+            <div class="product-type-item_description">{{product.description}}</div>
+        </div>
+    </div>
+</div>
