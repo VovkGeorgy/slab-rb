@@ -19,24 +19,23 @@ export class HomeComponent implements OnInit {
     constructor(private renderer: Renderer2) {
     }
 
-    isWeekend(date: NgbDateStruct) {
-        const d = new Date(date.year, date.month - 1, date.day);
-        return d.getDay() === 0 || d.getDay() === 6;
-    }
+    // isWeekend(date: NgbDateStruct) {
+    //     const d = new Date(date.year, date.month - 1, date.day);
+    //     return d.getDay() === 0 || d.getDay() === 6;
+    // }
+    //
+    // isDisabled(date: NgbDateStruct, current: { month: number }) {
+    //     return date.month !== current.month;
+    // }
 
-    isDisabled(date: NgbDateStruct, current: { month: number }) {
-        return date.month !== current.month;
-    }
-
-    ngOnInit() {
-        // let input_group_focus = document.getElementsByClassName('form-control');
-        const input_group = document.getElementsByClassName('input-group');
-        for (let i = 0; i < input_group.length; i++) {
-            input_group[i].children[0].addEventListener('focus', function () {
-                input_group[i].classList.add('input-group-focus');
+    ngOnInit(): void {
+        const inputGroup = document.getElementsByClassName('input-group');
+        for (let i = 0; i < inputGroup.length; i++) {
+            inputGroup[i].children[0].addEventListener('focus', () => {
+                inputGroup[i].classList.add('input-group-focus');
             });
-            input_group[i].children[0].addEventListener('blur', function () {
-                input_group[i].classList.remove('input-group-focus');
+            inputGroup[i].children[0].addEventListener('blur', () => {
+                inputGroup[i].classList.remove('input-group-focus');
             });
         }
     }

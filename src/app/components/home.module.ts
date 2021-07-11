@@ -13,6 +13,7 @@ import { HomeComponent } from './home.component';
 import { NotificationComponent } from './notification/notification.component';
 import { NgbdModalComponent } from './modal/modal.component';
 import { NgbdModalContent } from './modal/modal.component';
+import { GeneralInfoComponent } from './general-info/general-info.component';
 
 @NgModule({
     imports: [
@@ -30,7 +31,8 @@ import { NgbdModalContent } from './modal/modal.component';
         TypographyComponent,
         NotificationComponent,
         NgbdModalComponent,
-        NgbdModalContent
+        NgbdModalContent,
+        GeneralInfoComponent
     ],
     entryComponents: [NgbdModalContent],
     exports: [HomeComponent]
