@@ -13,7 +13,9 @@ const routes: Routes = [
     imports: [
         CommonModule,
         BrowserModule,
-        RouterModule.forRoot(routes)
+        RouterModule.forRoot(routes, {
+            anchorScrolling: 'enabled'
+        })
     ],
     exports: [],
 })
