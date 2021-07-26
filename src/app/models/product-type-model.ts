@@ -3,5 +3,6 @@ export interface ProductTypeModel {
     title: string;
     description: string;
     image: string;
-    url: string;
+    url?: string;
+    class?: string;
 }

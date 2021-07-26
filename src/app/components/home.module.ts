@@ -15,6 +15,7 @@ import { NgbdModalComponent } from './modal/modal.component';
 import { NgbdModalContent } from './modal/modal.component';
 import { GeneralInfoComponent } from './general-info/general-info.component';
 import { ProductTypesComponent } from './product-types/product-types.component';
+import { SlabFrontComponent } from './slab-front/slab-front.component';
 
 @NgModule({
     imports: [
@@ -34,7 +35,8 @@ import { ProductTypesComponent } from './product-types/product-types.component';
         NgbdModalComponent,
         NgbdModalContent,
         GeneralInfoComponent,
-        ProductTypesComponent
+        ProductTypesComponent,
+        SlabFrontComponent
     ],
     entryComponents: [NgbdModalContent],
     exports: [HomeComponent]
