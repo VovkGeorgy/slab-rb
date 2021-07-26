@@ -1,0 +1,15 @@
+<div class="slab-front" id="slab-front">
+    <div class="slab-front_row" *ngFor="let slabDesc of slabFrontDescription" [ngClass]="slabDesc.class">
+        <div class="slab-front_text">
+            <div class="title">
+                {{slabDesc.title}}
+            </div>
+            <div class="description">
+                {{slabDesc.description}}
+            </div>
+        </div>
+        <div class="slab-front_images">
+            <img class="slab-front_image" src="{{slabDesc.image}}">
+        </div>
+    </div>
+</div>
