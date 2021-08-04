@@ -16,6 +16,8 @@ import { NgbdModalContent } from './modal/modal.component';
 import { GeneralInfoComponent } from './general-info/general-info.component';
 import { ProductTypesComponent } from './product-types/product-types.component';
 import { SlabFrontComponent } from './slab-front/slab-front.component';
+import { ConsultationBlockComponent } from './consultation-block/consultation-block.component';
+import { SharedModule } from '../shared/shared.module';
 
 @NgModule({
     imports: [
@@ -24,7 +26,8 @@ import { SlabFrontComponent } from './slab-front/slab-front.component';
         NgbModule,
         NouisliderModule,
         RouterModule,
-        JwBootstrapSwitchNg2Module
+        JwBootstrapSwitchNg2Module,
+        SharedModule
     ],
     declarations: [
         HomeComponent,
@@ -36,7 +39,8 @@ import { SlabFrontComponent } from './slab-front/slab-front.component';
         NgbdModalContent,
         GeneralInfoComponent,
         ProductTypesComponent,
-        SlabFrontComponent
+        SlabFrontComponent,
+        ConsultationBlockComponent
     ],
     entryComponents: [NgbdModalContent],
     exports: [HomeComponent]

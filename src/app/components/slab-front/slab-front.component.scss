@@ -1,6 +1,11 @@
 .slab-front {
   padding: 30px 80px;
 
+  &_title {
+    text-align: center;
+    font-weight: bold;
+  }
+
   &_row {
     display: flex;
     flex-wrap: wrap;
