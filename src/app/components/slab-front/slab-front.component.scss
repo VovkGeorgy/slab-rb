@@ -4,6 +4,9 @@
   &_title {
     text-align: center;
     font-weight: bold;
+    border-bottom: 1px solid black;
+    min-height: 32px;
+    margin-bottom: 20px;
   }
 
   &_row {
