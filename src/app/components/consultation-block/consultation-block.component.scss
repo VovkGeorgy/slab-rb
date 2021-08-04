@@ -1,10 +1,12 @@
 .consultation {
   background-image: url('/assets/img/lake.jpg');
-  background-position: center;
-  background-size: cover;
   background-color: #00000054;
   background-blend-mode: color;
-
+  //paralax
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   .info-wrap {
     min-height: 400px;
     color: white;
