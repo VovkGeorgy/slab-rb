@@ -1,5 +1,7 @@
+import { ProductTypes } from './product-types';
+
 export interface ProductTypeModel {
-    type: string;
+    type: ProductTypes;
     title: string;
     description: string;
     image: string;

@@ -1,0 +1,10 @@
+<div class="tables" id="table">
+    <h3 class="tables_title">Столы из слэбов</h3>
+    <mat-divider class="title-divider"></mat-divider>
+    <div class="card-wrap">
+        <app-card *ngFor="let table of tables; let i = index"
+                  [card]="table"
+                  [cardHeaderImage]="'./assets/img/inst-logo.jpg'"
+        ></app-card>
+    </div>
+</div>

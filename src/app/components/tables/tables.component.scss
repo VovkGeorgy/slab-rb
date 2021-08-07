@@ -1,0 +1,17 @@
+.tables {
+  padding: 30px 80px;
+
+  &_title {
+    text-align: center;
+    font-weight: bold;
+    min-height: 24px;
+  }
+
+  .card-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+}
+

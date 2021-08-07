@@ -11,6 +11,7 @@ import { FooterComponent } from './shared/footer/footer.component';
 
 import { HomeModule } from './components/home.module';
 import { SharedModule } from './shared/shared.module';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 
 
 @NgModule({
@@ -26,7 +27,8 @@ import { SharedModule } from './shared/shared.module';
         RouterModule,
         HomeModule,
         AppRoutingModule,
-        SharedModule
+        SharedModule,
+        BrowserAnimationsModule
     ],
     providers: [],
     exports: [],

@@ -1,0 +1,36 @@
+.table-card {
+  width: 300px;
+  margin-bottom: 30px;
+
+  box-shadow: 4px 4px 18px -1px black;;
+  transform: scale(1);
+  transition: transform 1.5s;
+
+  &:hover {
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transition: transform 1.5s;
+    transform: scale(1.2)
+  }
+
+  &_description {
+    display: block;
+    margin-top: 20px;
+
+    height: 90px;
+    overflow: hidden;
+    margin-bottom: 0;
+    text-overflow: ellipsis;
+  }
+}
+
+.table-card:hover {
+  z-index: 10;
+
+  > .table-card_description {
+    display: block;
+    transition: display 1.5s;
+  }
+}
+
+

@@ -18,6 +18,8 @@ import { ProductTypesComponent } from './product-types/product-types.component';
 import { SlabFrontComponent } from './slab-front/slab-front.component';
 import { ConsultationBlockComponent } from './consultation-block/consultation-block.component';
 import { SharedModule } from '../shared/shared.module';
+import { TablesComponent } from './tables/tables.component';
+import { MatCardModule } from '@angular/material/card';
 
 @NgModule({
     imports: [
@@ -27,7 +29,7 @@ import { SharedModule } from '../shared/shared.module';
         NouisliderModule,
         RouterModule,
         JwBootstrapSwitchNg2Module,
-        SharedModule
+        SharedModule,
     ],
     declarations: [
         HomeComponent,
@@ -40,7 +42,8 @@ import { SharedModule } from '../shared/shared.module';
         GeneralInfoComponent,
         ProductTypesComponent,
         SlabFrontComponent,
-        ConsultationBlockComponent
+        ConsultationBlockComponent,
+        TablesComponent
     ],
     entryComponents: [NgbdModalContent],
     exports: [HomeComponent]
