@@ -7,19 +7,16 @@ import { JwBootstrapSwitchNg2Module } from 'jw-bootstrap-switch-ng2';
 import { RouterModule } from '@angular/router';
 
 import { BasicelementsComponent } from './basicelements/basicelements.component';
-import { NavigationComponent } from './navigation/navigation.component';
-import { TypographyComponent } from './typography/typography.component';
 import { HomeComponent } from './home.component';
 import { NotificationComponent } from './notification/notification.component';
-import { NgbdModalComponent } from './modal/modal.component';
-import { NgbdModalContent } from './modal/modal.component';
+import { NgbdModalComponent, NgbdModalContent } from './modal/modal.component';
 import { GeneralInfoComponent } from './general-info/general-info.component';
 import { ProductTypesComponent } from './product-types/product-types.component';
 import { SlabFrontComponent } from './slab-front/slab-front.component';
 import { ConsultationBlockComponent } from './consultation-block/consultation-block.component';
 import { SharedModule } from '../shared/shared.module';
 import { TablesComponent } from './tables/tables.component';
-import { MatCardModule } from '@angular/material/card';
+import { ExternalServicesComponent } from './external-services/external-services.component';
 
 @NgModule({
     imports: [
@@ -34,8 +31,6 @@ import { MatCardModule } from '@angular/material/card';
     declarations: [
         HomeComponent,
         BasicelementsComponent,
-        NavigationComponent,
-        TypographyComponent,
         NotificationComponent,
         NgbdModalComponent,
         NgbdModalContent,
@@ -43,7 +38,8 @@ import { MatCardModule } from '@angular/material/card';
         ProductTypesComponent,
         SlabFrontComponent,
         ConsultationBlockComponent,
-        TablesComponent
+        TablesComponent,
+        ExternalServicesComponent
     ],
     entryComponents: [NgbdModalContent],
     exports: [HomeComponent]

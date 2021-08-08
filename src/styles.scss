@@ -90,6 +90,15 @@ body {
   font-family: Roboto, "Helvetica Neue", sans-serif;
 }
 
+a {
+  color: rgba(225, 225, 225, 0.81) !important;
+
+
+  &:hover {
+    color: white !important;
+  }
+}
+
 
 .mat-card-image {
   margin: -16px -16px -16px -16px !important;
@@ -97,4 +106,12 @@ body {
 
 .title-divider {
   margin-bottom: 30px !important;
+}
+
+
+.paralax-background {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }

@@ -14,28 +14,28 @@ export class ProductTypesComponent implements OnInit {
             type: ProductTypes.SLAB_FRONT,
             title: 'Слэбы поперечные',
             description: 'Поперечные слэбы различных пород деревьев',
-            image: 'assets/img/slab-front.svg',
+            image: 'assets/img/svg/slab-front.svg',
             url: ProductTypes.SLAB_FRONT
         },
         {
             type: ProductTypes.SLAB_SIDE,
             title: 'Слэбы продольные',
             description: 'Продольные слэбы различных пород деревьев',
-            image: 'assets/img/slab-side.svg',
+            image: 'assets/img/svg/slab-side.svg',
             url: ProductTypes.SLAB_SIDE
         },
         {
             type: ProductTypes.TABLE,
             title: 'Столы',
             description: 'Столы из слэбов и эпоксидной смолы',
-            image: 'assets/img/table.svg',
+            image: 'assets/img/svg/table.svg',
             url: ProductTypes.TABLE
         },
         {
             type: ProductTypes.INTERIOR_ITEMS,
             title: 'Элементы интерьера',
             description: 'Светильники, панно, зеркала',
-            image: 'assets/img/furniture.svg',
+            image: 'assets/img/svg/furniture.svg',
             url: ProductTypes.INTERIOR_ITEMS
         }
     ];
