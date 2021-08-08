@@ -12,7 +12,7 @@
   &_row {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
     margin-bottom: 40px;
   }
@@ -42,8 +42,8 @@
   }
 
   &_images {
-    width: 500px;
-    height: 500px;
+    width: 400px;
+    height: 400px;
   }
 
   &_image {

@@ -8,25 +8,9 @@ import { NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 })
 
 export class HomeComponent implements OnInit {
-    page = 4;
-    page1 = 5;
-    focus;
-    focus1;
-    focus2;
-    date: { year: number, month: number };
-    model: NgbDateStruct;
 
-    constructor(private renderer: Renderer2) {
+    constructor() {
     }
-
-    // isWeekend(date: NgbDateStruct) {
-    //     const d = new Date(date.year, date.month - 1, date.day);
-    //     return d.getDay() === 0 || d.getDay() === 6;
-    // }
-    //
-    // isDisabled(date: NgbDateStruct, current: { month: number }) {
-    //     return date.month !== current.month;
-    // }
 
     ngOnInit(): void {
         const inputGroup = document.getElementsByClassName('input-group');

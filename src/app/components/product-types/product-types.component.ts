@@ -22,7 +22,7 @@ export class ProductTypesComponent implements OnInit {
             title: 'Слэбы продольные',
             description: 'Продольные слэбы различных пород деревьев',
             image: 'assets/img/svg/slab-side.svg',
-            url: ProductTypes.SLAB_SIDE
+            url: ''
         },
         {
             type: ProductTypes.TABLE,
@@ -36,7 +36,7 @@ export class ProductTypesComponent implements OnInit {
             title: 'Элементы интерьера',
             description: 'Светильники, панно, зеркала',
             image: 'assets/img/svg/furniture.svg',
-            url: ProductTypes.INTERIOR_ITEMS
+            url: ''
         }
     ];
 
